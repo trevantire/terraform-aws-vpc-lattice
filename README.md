@@ -111,3 +111,5 @@ See [`examples/basic`](examples/basic/) for a complete working example.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<!-- history: 2026-06-04 -->
